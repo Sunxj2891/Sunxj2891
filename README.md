@@ -10,7 +10,7 @@ Master of Information Technology student at the University of Melbourne (WAM 78/
 ## Experience
 
 **Xiaomi · Full-Stack & AI Agent Software Engineering Intern, Supply Chain Systems**  
-*Aug 2026 – Present*
+*13 Jul 2026 – Present*
 
 - Develop and debug supply-chain traceability features across Next.js/React front ends and NestJS APIs, covering company, order, and analytics workflows.
 - Assist with API-based Agent integration, data exchange, testing, defect fixes, and release documentation for supply-chain decision workflows.
